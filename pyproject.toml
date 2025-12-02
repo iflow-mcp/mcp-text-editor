@@ -1,5 +1,5 @@
 [project]
-name = "mcp-text-editor"
+name = "iflow-mcp_mcp-text-editor"
 dynamic = ["version"]
 description = "MCP Text Editor Server - Edit text files via MCP protocol"
 authors = [
@@ -77,7 +77,7 @@ explicit_package_bases = true
 mypy_path = "src"
 
 [tool.hatch.build.targets.wheel]
-
+packages = ["src/mcp_text_editor"]
 
 [tool.hatch.version]
 path = "src/mcp_text_editor/version.py"
